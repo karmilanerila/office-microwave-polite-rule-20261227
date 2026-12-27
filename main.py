@@ -1,3 +1,5 @@
+"""Write one ultra-polite rule for the shared office microwave."""
+
 import os
 
 ENTRY = (
